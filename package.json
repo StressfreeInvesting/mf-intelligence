@@ -1,0 +1,9 @@
+{
+  "name": "mf-intelligence",
+  "version": "6.0.0",
+  "description": "MF Intelligence - Smart Money + F&O Signal Scoring for Indian Equity Markets",
+  "scripts": {
+    "start": "npx serve public",
+    "build": "echo 'Static site - no build needed'"
+  }
+}
